@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pyc
+.pytest_cache/
+
+# артефакты тестовых прогонов
+report*.xml
+allure-results*/
+allure-report/

@@ -1,0 +1,5 @@
+[
+  {"user_role": "admin", "expected_status": 200},
+  {"user_role": "blocked_user", "expected_status": 200},
+  {"user_role": "invalid_profile", "expected_status": 200}
+]
